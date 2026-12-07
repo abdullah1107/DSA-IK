@@ -95,5 +95,14 @@ def check_palindrome(st, left, right):
         return False
     return check_palindrome(st, left+1, right-1)
 
-print(check_palindrome("MADAM", 0, len("MADAM")-1))
+#print(check_palindrome("MADAM", 0, len("MADAM")-1))
+
+def fibonacci(n):
+    if n == 0 or n == 1 or n == 2:
+        return 1
+    return fibonacci(n-1) + fibonacci(n-2)
+
+
+print(fibonacci(5))
+
 
