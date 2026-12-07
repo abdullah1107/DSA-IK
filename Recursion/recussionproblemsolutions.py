@@ -84,4 +84,16 @@ def reverse_string(st, index):
     
     reverse_string(st, index-1)
 
-reverse_string("mamun", len("mamun")-1)
+#reverse_string("mamun", len("mamun")-1)
+
+################### Check Palindrome ##############
+
+def check_palindrome(st, left, right):
+    if left == right:
+        return True
+    if st[left] != st[right]:
+        return False
+    return check_palindrome(st, left+1, right-1)
+
+print(check_palindrome("MADAM", 0, len("MADAM")-1))
+
