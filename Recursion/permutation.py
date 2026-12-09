@@ -44,6 +44,7 @@ def all_permutation(arr, index, prefix, results):
     # Exclude
     all_permutation(arr, index + 1, prefix, results)
 
+
 results = []
 
 all_permutation([1, 2, 3], 0, [], results)
