@@ -37,7 +37,7 @@ def permutation(arr, index, prefix, results):
     
     remaining = arr[ :index] + arr[index+1: ]
     #include
-    permutation(remaining, 0, prefix+ [arr[index]], results)
+    permutation(remaining, 0, prefix + [arr[index]], results)
     
     
     #exclude
