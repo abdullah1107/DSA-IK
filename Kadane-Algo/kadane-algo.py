@@ -11,6 +11,28 @@ def max_subarray(nums):
 
     return max_sum
 
+def max_sub(nums, index, results, max_sum):
+    
+    if index == len(nums):
+        return max_sum
+
+    if results < 0:
+        results = 0
+
+    if max_sum<results:
+        max_sum = results
+
+    #results = max(nums[index], results + nums[index])
+
+    #max_sum = max(max_sum, results)
+
+    #results += nums[index]
 
 
-print(max_subarray([-2, 1, -3, 4, -1, 2, 1, -5, 4]))
+
+    return max_sub(nums, index+1, results+nums[index], max_sum)
+    
+print(max_sub([-2, 1, -3, 4, -1, 2, 1, -5, 4], 0, 0, 0))
+
+
+#print(max_subarray([-2, 1, -3, 4, -1, 2, 1, -5, 4]))
