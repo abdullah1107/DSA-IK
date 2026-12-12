@@ -11,6 +11,9 @@ def max_subarray(nums):
 
     return max_sum
 
+
+###########################################second################################
+
 def max_sub(nums, index, results, max_sum):
     
     if index == len(nums):
@@ -27,8 +30,6 @@ def max_sub(nums, index, results, max_sum):
     #max_sum = max(max_sum, results)
 
     #results += nums[index]
-
-
 
     return max_sub(nums, index+1, results+nums[index], max_sum)
     
