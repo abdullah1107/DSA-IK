@@ -18,32 +18,17 @@ class NewNode:
         self.right = None
 
 
-    # def insert_bst(node, value):
+    def insert_bst(node, value):
 
-        
-
-    #     if node is None:
-    #         return NewNode(value)
-
-    #     if value < node.value:
-    #         node.left = NewNode.insert_bst(node.left, value)
-    #     elif value > node.value:
-    #         node.right = NewNode.insert_bst(node.right, value)
-
-    #     return node
-
-    def insert(self, value):
-
-        if self.value is None:
+        if node is None:
             return NewNode(value)
 
-        if self.value > value:
-            self.left = self.insert(self.left, value)
-        else:
-            self.right = self.insert(self.right, value)
+        if value < node.value:
+            node.left = NewNode.insert_bst(node.left, value)
+        elif value > node.value:
+            node.right = NewNode.insert_bst(node.right, value)
 
-        return self
-    
+        return node
 
     def is_found(node, value):
         
@@ -64,19 +49,17 @@ class NewNode:
 
 values = [7, 5, 9, 3, 6, 8, 10]
 
+root = None
+
 for value in values:
-    root = insert(value)
+    root = NewNode.insert_bst(root, value)
 
-# root = None
-
-# for value in values:
-#     root = NewNode.insert_bst(root, value)
+print(root)
 
 
-
-# print(NewNode.is_found(root, 6))
-# print(NewNode.is_found(root, 10))
-# print(NewNode.is_found(root, 15))
+print(NewNode.is_found(root, 6))
+print(NewNode.is_found(root, 10))
+print(NewNode.is_found(root, 15))
         
     
     
