@@ -54,7 +54,6 @@ root = None
 for value in values:
     root = NewNode.insert_bst(root, value)
 
-print(root)
 
 
 print(NewNode.is_found(root, 6))
